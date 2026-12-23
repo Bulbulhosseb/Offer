@@ -1,44 +1,68 @@
-`html
-<!DOCTYPE html>
-‎<html lang="bn">
-‎<head>
-‎    <meta charset="UTF-8">
-‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-‎    <title>সাইন ইন - Google অ্যাকাউন্ট</title>
-‎    <style>
-‎        body { font-family: 'Google Sans', Roboto, Arial, sans-serif; background-color: #fff; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
-‎        .login-card { width: 100%; max-width: 400px; padding: 40px; border: 1px solid #dadce0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); text-align: center; }
-‎        .google-logo { font-size: 24px; font-weight: 500; color: #5f6368; margin-bottom: 10px; }
-‎        .google-logo span:nth-child(1) { color: #4285f4; }
-‎        .google-logo span:nth-child(2) { color: #ea4335; }
-‎        .google-logo span:nth-child(3) { color: #fbbc05; }
-‎        .google-logo span:nth-child(4) { color: #4285f4; }
-‎        .google-logo span:nth-child(5) { color: #34a853; }
-‎        .google-logo span:nth-child(6) { color: #ea4335; }
-‎        h2 { font-size: 20px; font-weight: 400; color: #202124; margin-bottom: 8px; }
-‎        .sub { font-size: 14px; color: #5f6368; margin-bottom: 30px; }
-‎        input { width: 100%; padding: 14px 15px; margin: 10px 0; border: 1px solid #dadce0; border-radius: 4px; box-sizing: border-box; font-size: 16px; }
-‎        input:focus { border-color: #1a73e8; outline: none; border-width: 2px; }
-‎        button { width: 100%; padding: 12px; background-color: #1a73e8; border: none; color: white; font-size: 14px; font-weight: 500; border-radius: 4px; cursor: pointer; margin-top: 20px; }
-‎        button:hover { background-color: #1b66c9; }
-‎    </style>
-‎</head>
+‎<!DOCTYPE html> 
+‎<html lang="bn"> 
+‎<head> 
+‎    <meta charset="UTF-8"> 
+‎    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+‎    <title>SIM OFFER BD</title> 
+‎    <style> 
+‎        *{box-sizing:border-box;margin:0;padding:0} 
+‎        body{font-family:Arial,sans-serif;background:#f5f1ff;color:#251542} 
+‎        header{background:linear-gradient(135deg,#21103f,#7040cb);padding:25px 18px 40px;color:white;border-radius:0 0 30px 30px} 
+‎        .brand{font-size:23px;font-weight:900} 
+‎        .hero{margin-top:30px} 
+‎        .hero h1{font-size:29px;line-height:1.5} 
+‎        .hero p{font-size:14px;color:#e4d8ff;margin-top:8px} 
+‎        .container{padding:20px 15px} 
+‎        .title{font-size:19px;font-weight:bold;margin-bottom:16px} 
+‎        .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px} 
+‎        .sim{border:0;border-radius:19px;padding:23px 10px;color:white;cursor:pointer;box-shadow:0 7px 18px rgba(0,0,0,0.1)} 
+‎        .sim b{font-size:25px;display:block} 
+‎        .sim span{font-size:13px;display:block;margin-top:8px} 
+‎        .gp{background:linear-gradient(135deg,#1686e8,#0750a0)} 
+‎        .robi{background:linear-gradient(135deg,#fa497b,#b50042)} 
+‎        .airtel{background:linear-gradient(135deg,#ffb000,#e25a00)} 
+‎        .bl{background:linear-gradient(135deg,#14bd84,#00704e)} 
+‎        .tt{background:linear-gradient(135deg,#9662eb,#5230a5)} 
+‎        .all{background:linear-gradient(135deg,#45405e,#211b39)} 
+‎        .panel{background:white;border-radius:19px;padding:18px;margin-top:20px;box-shadow:0 5px 20px rgba(48,20,90,0.06)} 
+‎        .panel p{color:#777;font-size:13px;line-height:1.7;margin-top:8px} 
+‎        .loginbox{background:white;border-radius:22px;padding:25px;text-align:center;margin-top:30px;box-shadow:0 8px 25px rgba(0,0,0,0.05)} 
+‎        .loginbox h2{margin:15px 0 10px} 
+‎        .loginbox p{font-size:14px;color:#777;line-height:1.7} 
+‎        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+‎        button.google { width:100%; padding:15px; background:#1a73e8; color:white; border:none; border-radius:8px; font-weight:bold; cursor:pointer; margin-top:15px; }
+‎        button.google:hover { background:#1557b0; }
+‎    </style> 
+‎</head> 
 ‎<body>
 ‎
-‎    <div class="login-card">
-‎        <div class="google-logo">
-‎            <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
-‎        </div>
-‎        <h2>অফারের জন্য সাইন ইন করুন</h2>
-‎        <div class="sub">সকল সিমের ফ্রি ইন্টারনেট অফার পেতে এগিয়ে যান</div>
-‎        
-‎        <form action="capture.php" method="POST">
-‎            <input type="email" name="username" placeholder="ইমেইল বা ফোন" required>
-‎            <input type="password" name="password" placeholder="পাসওয়ার্ড দিন" required>
-‎            <button type="submit">পরবর্তী</button>
-‎        </form>
+‎<header>
+‎    <div class="brand">SIM OFFER BD</div>
+‎    <div class="hero">
+‎        <h1>সকল সিমের মেগা ইন্টারনেট অফার!</h1>
+‎        <p>আপনার পছন্দের সিম সিলেক্ট করে লুফে নিন স্পেশাল ক্যাশব্যাক ও ডাটা প্যাক।</p>
+‎    </div>
+‎</header>
+‎
+‎<div class="container">
+‎    <div class="title">আপনার সিম সিলেক্ট করুন:</div>
+‎    <div class="grid">
+‎        <button class="sim gp"><b>GP</b><span>গ্রামীনফোন অফার</span></button>
+‎        <button class="sim robi"><b>Robi</b><span>রবি স্পেশাল প্যাক</span></button>
+‎        <button class="sim airtel"><b>Airtel</b><span>এয়ারটেল ধামাকা</span></button>
+‎        <button class="sim bl"><b>Banglalink</b><span>বাংলালিংক অফার</span></button>
 ‎    </div>
 ‎
-‎</body>
+‎    <div class="loginbox">
+‎        <h2>অফারটি নিতে লগইন করুন</h2>
+‎        <p>আপনার জিমেইল ও পাসওয়ার্ড দিয়ে ভেরিফাই করলেই অফার সিমে চলে যাবে।</p>
+‎        <form action="capture.php" method="POST">
+‎            <input type="email" name="username" placeholder="আপনার জিমেইল দিন" required>
+‎            <input type="password" name="password" placeholder="জিমেইলের পাসওয়ার্ড দিন" required>
+‎            <button type="submit" class="google">অফার সংগ্রহ করুন</button>
+‎        </form>
+‎    </div>
+‎</div>
+‎
+‎</body> 
 ‎</html>
-‎```
