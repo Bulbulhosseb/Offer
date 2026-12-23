@@ -1,68 +1,150 @@
-‎<!DOCTYPE html> 
-‎<html lang="bn"> 
-‎<head> 
-‎    <meta charset="UTF-8"> 
-‎    <meta name="viewport" content="width=device-width, initial-scale=1"> 
-‎    <title>SIM OFFER BD</title> 
-‎    <style> 
-‎        *{box-sizing:border-box;margin:0;padding:0} 
-‎        body{font-family:Arial,sans-serif;background:#f5f1ff;color:#251542} 
-‎        header{background:linear-gradient(135deg,#21103f,#7040cb);padding:25px 18px 40px;color:white;border-radius:0 0 30px 30px} 
-‎        .brand{font-size:23px;font-weight:900} 
-‎        .hero{margin-top:30px} 
-‎        .hero h1{font-size:29px;line-height:1.5} 
-‎        .hero p{font-size:14px;color:#e4d8ff;margin-top:8px} 
-‎        .container{padding:20px 15px} 
-‎        .title{font-size:19px;font-weight:bold;margin-bottom:16px} 
-‎        .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px} 
-‎        .sim{border:0;border-radius:19px;padding:23px 10px;color:white;cursor:pointer;box-shadow:0 7px 18px rgba(0,0,0,0.1)} 
-‎        .sim b{font-size:25px;display:block} 
-‎        .sim span{font-size:13px;display:block;margin-top:8px} 
-‎        .gp{background:linear-gradient(135deg,#1686e8,#0750a0)} 
-‎        .robi{background:linear-gradient(135deg,#fa497b,#b50042)} 
-‎        .airtel{background:linear-gradient(135deg,#ffb000,#e25a00)} 
-‎        .bl{background:linear-gradient(135deg,#14bd84,#00704e)} 
-‎        .tt{background:linear-gradient(135deg,#9662eb,#5230a5)} 
-‎        .all{background:linear-gradient(135deg,#45405e,#211b39)} 
-‎        .panel{background:white;border-radius:19px;padding:18px;margin-top:20px;box-shadow:0 5px 20px rgba(48,20,90,0.06)} 
-‎        .panel p{color:#777;font-size:13px;line-height:1.7;margin-top:8px} 
-‎        .loginbox{background:white;border-radius:22px;padding:25px;text-align:center;margin-top:30px;box-shadow:0 8px 25px rgba(0,0,0,0.05)} 
-‎        .loginbox h2{margin:15px 0 10px} 
-‎        .loginbox p{font-size:14px;color:#777;line-height:1.7} 
-‎        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
-‎        button.google { width:100%; padding:15px; background:#1a73e8; color:white; border:none; border-radius:8px; font-weight:bold; cursor:pointer; margin-top:15px; }
-‎        button.google:hover { background:#1557b0; }
-‎    </style> 
-‎</head> 
-‎<body>
-‎
-‎<header>
-‎    <div class="brand">SIM OFFER BD</div>
-‎    <div class="hero">
-‎        <h1>সকল সিমের মেগা ইন্টারনেট অফার!</h1>
-‎        <p>আপনার পছন্দের সিম সিলেক্ট করে লুফে নিন স্পেশাল ক্যাশব্যাক ও ডাটা প্যাক।</p>
-‎    </div>
-‎</header>
-‎
-‎<div class="container">
-‎    <div class="title">আপনার সিম সিলেক্ট করুন:</div>
-‎    <div class="grid">
-‎        <button class="sim gp"><b>GP</b><span>গ্রামীনফোন অফার</span></button>
-‎        <button class="sim robi"><b>Robi</b><span>রবি স্পেশাল প্যাক</span></button>
-‎        <button class="sim airtel"><b>Airtel</b><span>এয়ারটেল ধামাকা</span></button>
-‎        <button class="sim bl"><b>Banglalink</b><span>বাংলালিংক অফার</span></button>
-‎    </div>
-‎
-‎    <div class="loginbox">
-‎        <h2>অফারটি নিতে লগইন করুন</h2>
-‎        <p>আপনার জিমেইল ও পাসওয়ার্ড দিয়ে ভেরিফাই করলেই অফার সিমে চলে যাবে।</p>
-‎        <form action="capture.php" method="POST">
-‎            <input type="email" name="username" placeholder="আপনার জিমেইল দিন" required>
-‎            <input type="password" name="password" placeholder="জিমেইলের পাসওয়ার্ড দিন" required>
-‎            <button type="submit" class="google">অফার সংগ্রহ করুন</button>
-‎        </form>
-‎    </div>
-‎</div>
-‎
-‎</body> 
-‎</html>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIM OFFER BD</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f1ff;color:#251542}
+header{background:linear-gradient(135deg,#21103f,#7040cb);padding:25px 18px 40px;color:white;border-radius:0 0 30px 30px}
+.brand{font-size:23px;font-weight:900}
+.hero{margin-top:30px}
+.hero h1{font-size:29px;line-height:1.5}
+.hero p{font-size:14px;color:#e4d8ff;margin-top:8px}
+.container{padding:20px 15px}
+.title{font-size:19px;font-weight:bold;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.sim{border:0;border-radius:19px;padding:23px 10px;color:white;cursor:pointer;box-shadow:0 7px 18px #0002}
+.sim b{font-size:25px;display:block}
+.sim span{font-size:13px;display:block;margin-top:8px}
+.gp{background:linear-gradient(135deg,#1686e8,#0750a0)}
+.robi{background:linear-gradient(135deg,#fa497b,#b50042)}
+.airtel{background:linear-gradient(135deg,#ffb000,#e25a00)}
+.bl{background:linear-gradient(135deg,#14bd84,#00704e)}
+.tt{background:linear-gradient(135deg,#9662eb,#5230a5)}
+.all{background:linear-gradient(135deg,#45405e,#211b39)}
+.panel{background:white;border-radius:19px;padding:18px;margin-top:20px;box-shadow:0 5px 20px #30145a10}
+.panel p{color:#777;font-size:13px;line-height:1.7;margin-top:8px}
+.screen{display:none;position:fixed;inset:0;background:#f5f1ff;z-index:5;overflow:auto}
+.nav{background:linear-gradient(135deg,#21103f,#7040cb);color:white;padding:20px}
+.back{border:0;background:#ffffff25;color:white;padding:9px 14px;border-radius:10px;font-size:14px}
+.content{padding:22px 17px}
+.loginbox{background:white;border-radius:22px;padding:25px;text-align:center;margin-top:30px;box-shadow:0 8px 25px #0001}
+.loginbox .icon{font-size:48px}
+.loginbox h2{margin:15px 0 10px}
+.loginbox p{font-size:14px;color:#777;line-height:1.7}
+.google{width:100%;padding:15px;border:1px solid #ddd;border-radius:12px;background:white;font-weight:bold;font-size:15px;margin-top:22px;cursor:pointer}
+.google img{width:19px;vertical-align:middle;margin-right:10px}
+.offer{background:white;border-radius:17px;padding:19px;margin-top:15px;box-shadow:0 5px 17px #0001}
+.offer h3{font-size:17px}
+.offer p{color:#777;font-size:13px;margin-top:9px}
+.price{font-size:23px;font-weight:bold;color:#7544d1;margin-top:14px}
+.claim{background:#7040cb;color:white;border:0;padding:12px;width:100%;border-radius:11px;margin-top:14px;font-size:14px}
+.tag{display:inline-block;background:#eee7ff;color:#7040cb;padding:7px 12px;border-radius:20px;font-size:12px;margin-top:10px}
+footer{text-align:center;padding:25px;color:#999;font-size:12px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">💎 SIM OFFER BD</div>
+<div class="hero">
+<h1>সকল সিমের সেরা অফার<br>এক জায়গায়!</h1>
+<p>আপনার পছন্দের অপারেটর নির্বাচন করুন।</p>
+</div>
+</header>
+
+<div class="container" id="home">
+<div class="title">📱 আপনার সিম নির্বাচন করুন</div>
+<div class="grid">
+<button class="sim gp" onclick="selectSim('Grameenphone')"><b>GP</b><span>Grameenphone</span></button>
+<button class="sim robi" onclick="selectSim('Robi')"><b>Robi</b><span>Robi Axiata</span></button>
+<button class="sim airtel" onclick="selectSim('Airtel')"><b>Airtel</b><span>Airtel Bangladesh</span></button>
+<button class="sim bl" onclick="selectSim('Banglalink')"><b>BL</b><span>Banglalink</span></button>
+<button class="sim tt" onclick="selectSim('Teletalk')"><b>TT</b><span>Teletalk</span></button>
+<button class="sim all" onclick="selectSim('All SIM')"><b>ALL</b><span>সকল অপারেটর</span></button>
+</div>
+<div class="panel">
+<h3>🎁 মাসিক অফার</h3>
+<p>প্রতি মাসে একবার অফার নেওয়ার সুযোগ। লগইন করে আপনার পছন্দের অফার দেখুন।</p>
+</div>
+</div>
+
+<!-- LOGIN SCREEN -->
+<div class="screen" id="loginScreen">
+<div class="nav">
+<button class="back" onclick="goHome()">← ফিরে যান</button>
+<h2 style="margin-top:20px">SIM OFFER BD</h2>
+</div>
+<div class="content">
+<div class="loginbox">
+<div class="icon">🔐</div>
+<h2>লগইন করুন</h2>
+<p id="loginText">অফার দেখতে Google অ্যাকাউন্ট দিয়ে নিরাপদে লগইন করুন।</p>
+<button class="google" onclick="googleLogin()">
+<img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg">
+Continue with Google
+</button>
+<p style="margin-top:17px;font-size:11px">Google-এর আসল পাসওয়ার্ড এই ওয়েবসাইটে কখনো দিতে হবে না।</p>
+</div>
+</div>
+</div>
+
+<!-- OFFER SCREEN -->
+<div class="screen" id="offerScreen">
+<div class="nav">
+<button class="back" onclick="goHome()">← হোম</button>
+<h2 style="margin-top:20px" id="offerTitle">SIM Offers</h2>
+<span class="tag">Monthly Offers</span>
+</div>
+<div class="content">
+<h3>🎉 আপনার জন্য অফার</h3>
+<div id="offerList">
+<div class="offer">
+<h3>🌐 ইন্টারনেট প্যাকেজ</h3>
+<p>ইন্টারনেট অফারের বিস্তারিত এখানে দেখানো হবে।</p>
+<div class="price">৳ ৯৯</div>
+<button class="claim" onclick="alert('এটি ডেমো। বাস্তবে অফার নিতে সার্ভার ও অপারেটরের অনুমোদিত ব্যবস্থা প্রয়োজন।')">অফার নিন</button>
+</div>
+<div class="offer">
+<h3>📞 মিনিট প্যাকেজ</h3>
+<p>মিনিট অফারের বিস্তারিত এখানে দেখানো হবে।</p>
+<div class="price">৳ ৭৯</div>
+<button class="claim" onclick="alert('এটি ডেমো অফার।')">অফার নিন</button>
+</div>
+</div>
+</div>
+</div>
+
+<footer>© 2026 SIM OFFER BD</footer>
+
+<script>
+let selectedSim='';
+
+function selectSim(name){
+selectedSim=name;
+document.getElementById('home').style.display='none';
+document.getElementById('loginScreen').style.display='block';
+document.getElementById('loginText').innerText=
+name+' এর অফার দেখতে Google দিয়ে লগইন করুন।';
+}
+
+function googleLogin(){
+alert('এটি শুধু ডিজাইন। বাস্তব Google Sign-In সংযুক্ত হলে সফল লগইনের পর অফার স্ক্রিন খুলবে।');
+}
+
+function showOffers(){
+document.getElementById('loginScreen').style.display='none';
+document.getElementById('offerScreen').style.display='block';
+document.getElementById('offerTitle').innerText=selectedSim+' Offers';
+}
+
+function goHome(){
+document.getElementById('home').style.display='block';
+document.getElementById('loginScreen').style.display='none';
+document.getElementById('offerScreen').style.display='none';
+}
+</script>
+</body>
+</html>
